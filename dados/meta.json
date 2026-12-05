@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T11:05:57.305Z",
+ "geradoEm": "2026-12-05T03:32:39.626Z",
  "fontes": {
   "proventos": {
    "url": "https://sistemaswebb3-listados.b3.com.br/",
@@ -23,5 +23,5 @@
    "ok": true
   }
  },
- "dataBasePrecos": "2026-12-03"
+ "dataBasePrecos": "2026-12-04"
 }
